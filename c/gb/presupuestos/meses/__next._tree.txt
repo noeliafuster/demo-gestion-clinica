@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/2u2fhbq-ima3i.css","style"]
+:HL["/_next/static/media/GeistMono_Variable.p.2vtemngyy8z-u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/Geist_Variable-s.p.43azbxi7zpibd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":"meses","h":96,"c":"$Q5"}]]
+3:[["children",{"s":"presupuestos","h":96,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"clinic","t":"d","k":"gb","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"c","h":262240,"c":"$Q2"}]]
+0:{"b":"TfqLY8SU5UIzfMc-fXNuy","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
